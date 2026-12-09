@@ -1,20 +1,20 @@
 {
-  "name": "xmljson",
-  "package": "xmljson",
-  "version": "1.0.0",
-  "title": "مكتبة xmljson — مكتبة xmljson للغة APL للغة APL",
-  "description": "مكتبة xmljson للغة APL. كلمات عربية للغة APL تلف حزمة xmljson.",
-  "entry": "xmljson_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "xmljson"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "xmljson"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-xmljson"
+ "name": "xmljson",
+ "package": "xmljson",
+ "version": "1.0.0",
+ "title": "مكتبة xmljson للغة APL",
+ "description": "مكتبة xmljson للغة APL. كلمات عربية للغة APL تلف حزمة xmljson.",
+ "entry": "xmljson_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "xmljson"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "xmljson"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-xmljson"
 }
